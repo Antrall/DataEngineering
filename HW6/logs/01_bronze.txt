@@ -1,0 +1,10 @@
+bucket hh-lake at http://localhost:9000: exists
+lake.bronze.vacancies: source ../HW3/data/it_vacancies_2024.csv (269 MiB)
+lake.bronze.vacancies: 250000 rows, 23 columns, all columns are strings: True
+lake.bronze.skill_aliases: source ../HW3/data/skills_alias.csv (0 MiB)
+lake.bronze.skill_aliases: 155 rows, 2 columns, all columns are strings: True
+== data files of the bronze vacancies table
+file                                                          format   records  size, MiB
+------------------------------------------------------------  -------  -------  ---------
+00000-2-9d110198-883d-4b73-bb5f-fc85f8414f49-0-00001.parquet  PARQUET  250000   15.9     
+total: 1 files, 250000 records

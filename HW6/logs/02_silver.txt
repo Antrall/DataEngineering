@@ -1,0 +1,59 @@
+segment: Программист, разработчик на C и C++
+lake.bronze.vacancies: 250000 rows, segment rows: 49801
+== data quality checks
+check                       on failure                   checked  failed
+--------------------------  ---------------------------  -------  ------
+salary_in_range             exclude salary from medians  49801    0     
+salary_bounds_ordered       exclude salary from medians  49801    0     
+salary_currency_known       exclude salary from medians  49801    0     
+published_not_in_future     drop row                     49801    0     
+required_fields_present     drop row                     49801    0     
+skills_present              keep row, no stacks          49801    1557  
+skills_converted_correctly  drop row                     49801    0     
+types_converted_correctly   drop row                     49801    0     
+vacancy_id_unique           drop row                     49801    0     
+== silver table
+lake.silver.vacancies: 49801 rows (dropped by checks: 0)
+vacancies with a salary: 28681, of them valid for medians: 28681
+median net salary of all valid salaries: 147030.0
+== silver columns
+column         type         
+-------------  -------------
+vacancy_id     bigint       
+status         string       
+snapshot_date  date         
+published_at   timestamp    
+area           string       
+employer_id    bigint       
+employer_name  string       
+name           string       
+role           string       
+sphere         string       
+salary_from    double       
+salary_to      double       
+currency       string       
+gross          boolean      
+salary_rub     double       
+salary_valid   boolean      
+experience     string       
+schedule       string       
+employment     string       
+skills         array<string>
+== partitions (month of publication)
+published month  records  files
+---------------  -------  -----
+2024-01          2715     1    
+2024-02          4851     1    
+2024-03          5150     1    
+2024-04          4837     1    
+2024-05          5208     1    
+2024-06          4977     1    
+2024-07          5074     1    
+2024-08          5248     1    
+2024-09          5029     1    
+2024-10          5182     1    
+2024-11          1530     1    
+== sample rows
+90000163  2024-08-20  salary_rub=88000.0  skills=['Boost', 'Linux', 'RTOS', 'Алгоритмы и структуры данных']
+90000192  2024-08-24  salary_rub=None  skills=['C++', 'Git', 'Linear algebra', 'OpenCV', 'Компьютерное зрение']
+90000275  2024-10-06  salary_rub=None  skills=['C#', 'C++', 'DirectX', 'Git', 'STL']

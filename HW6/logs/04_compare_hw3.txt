@@ -1,0 +1,65 @@
+lake.gold.skill_stacks: current snapshot 5833463511761187952, min_salaried_vacancies = 30
+median of all valid salaries (silver): 147030.0
+== vacancy counts of all stacks against HW3 (results/duckdb/skills_N.csv)
+stack size  rows in HW3  rows in gold  identical
+----------  -----------  ------------  ---------
+1           97           97            True     
+2           4574         4574          True     
+3           82364        82364         True     
+== medians of single skills against HW3 (results/analysis/skill_median.csv)
+single skills with at least 300 salaries: HW3 80 rows, gold 80 rows, identical: True
+== pairs, top 10 that raise the salary relative to the base: identical to HW3 pair_effect_up.csv: True
+stack                                       with salary  median    base                          delta to base
+------------------------------------------  -----------  --------  ----------------------------  -------------
+C++ + Low latency                           1323         357500.0  C++                           205250.0     
+Low latency + Алгоритмы и структуры данных  361          355830.0  Алгоритмы и структуры данных  203580.0     
+Linux + Low latency                         1046         372360.0  Linux                         203360.0     
+Low latency + Python                        449          376000.0  Python                        202870.0     
+CMake + Low latency                         439          368010.0  CMake                         198510.0     
+Low latency + STL                           426          350500.0  STL                           189985.0     
+Git + Low latency                           832          341000.0  Git                           186500.0     
+Low latency + TCP/IP                        460          372000.0  TCP/IP                        177120.0     
+Boost + Low latency                         370          357275.0  Boost                         176315.0     
+C++17 + SIMD                                215          387000.0  C++17                         175000.0     
+== pairs, top 10 that lower the salary relative to the base: identical to HW3 pair_effect_down.csv: True
+stack                                  with salary  median    base                          delta to base
+-------------------------------------  -----------  --------  ----------------------------  -------------
+C++20 + Redis                          105          161820.0  C++20                         -77180.0     
+Delphi + Алгоритмы и структуры данных  122          77430.0   Алгоритмы и структуры данных  -74820.0     
+C++20 + Protobuf                       123          164430.0  C++20                         -74570.0     
+C++20 + CI/CD                          162          166302.5  C++20                         -72697.5     
+C++ + Delphi                           738          82250.0   C++                           -70000.0     
+C++ + MFC                              985          84390.0   C++                           -67860.0     
+MFC + Алгоритмы и структуры данных     131          84500.0   Алгоритмы и структуры данных  -67750.0     
+C++ + Pascal                           512          86000.0   C++                           -66250.0     
+C++ + Visual Studio                    973          88740.0   C++                           -63510.0     
+C++ + SVN                              859          92000.0   C++                           -60250.0     
+== triples, top 10 that raise the salary relative to the base: identical to HW3 triple_effect_up.csv: True
+stack                                             with salary  median    base                                delta to base
+------------------------------------------------  -----------  --------  ----------------------------------  -------------
+CMake + Low latency + Python                      152          395555.0  CMake + Python                      209810.0     
+C++ + Low latency + Python                        440          383670.0  C++ + Python                        206190.0     
+CMake + Low latency + STL                         148          373665.0  CMake + STL                         202275.0     
+C++ + Linux + Low latency                         1024         377623.5  C++ + Linux                         201623.5     
+C++17 + Python + SIMD                             70           419670.0  C++17 + Python                      200430.0     
+CMake + Linux + Low latency                       358          380595.0  CMake + Linux                       200070.0     
+Bash + Low latency + Python                       86           418905.0  Bash + Python                       199350.0     
+C++ + Low latency + Алгоритмы и структуры данных  358          357350.0  C++ + Алгоритмы и структуры данных  199010.0     
+C++ + CMake + Low latency                         431          371500.0  C++ + CMake                         197500.0     
+C++17 + Low latency + Python                      160          416686.5  C++17 + Python                      197446.5     
+== triples, top 10 that lower the salary relative to the base: identical to HW3 triple_effect_down.csv: True
+stack                                        with salary  median    base                                   delta to base
+-------------------------------------------  -----------  --------  -------------------------------------  -------------
+C++20 + Linux + Redis                        86           158017.5  C++20 + Linux                          -92542.5     
+C++20 + Protobuf + Многопоточность           75           164430.0  C++20 + Многопоточность                -89175.0     
+C++20 + CI/CD + Многопоточность              92           164900.0  C++20 + Многопоточность                -88705.0     
+Linux + Алгоритмы и структуры данных + ООП   169          97000.0   Linux + Алгоритмы и структуры данных   -85700.0     
+Asio + C++20 + Linux                         73           165000.0  C++20 + Linux                          -85560.0     
+C++20 + Linux + Protobuf                     105          165300.0  C++20 + Linux                          -85260.0     
+C++20 + CI/CD + TCP/IP                       83           161000.0  C++20 + TCP/IP                         -83250.0     
+Python + Алгоритмы и структуры данных + ООП  102          96035.0   Python + Алгоритмы и структуры данных  -82965.0     
+C++ + Delphi + Алгоритмы и структуры данных  103          75500.0   C++ + Алгоритмы и структуры данных     -82840.0     
+C++ + C++20 + Redis                          103          161820.0  C++ + C++20                            -81980.0     
+== summary
+counts identical: True, single medians identical: True, effect lists identical: True
+tag 'hw3' set on snapshot 5833463511761187952; all comparisons identical: True

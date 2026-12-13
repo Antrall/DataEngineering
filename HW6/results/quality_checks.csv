@@ -1,0 +1,10 @@
+check,on_failure,checked,failed
+salary_in_range,exclude salary from medians,49801,0
+salary_bounds_ordered,exclude salary from medians,49801,0
+salary_currency_known,exclude salary from medians,49801,0
+published_not_in_future,drop row,49801,0
+required_fields_present,drop row,49801,0
+skills_present,"keep row, no stacks",49801,1557
+skills_converted_correctly,drop row,49801,0
+types_converted_correctly,drop row,49801,0
+vacancy_id_unique,drop row,49801,0

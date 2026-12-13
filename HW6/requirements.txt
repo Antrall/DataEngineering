@@ -1,0 +1,5 @@
+pyspark==4.0.1
+pyiceberg[sql-sqlite,pyarrow]==0.12.0
+boto3
+pandas
+matplotlib

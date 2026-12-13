@@ -1,0 +1,20 @@
+== every check must fire on a deliberately broken row and stay silent on a good one
+case                                failed checks                                                                result
+----------------------------------  ---------------------------------------------------------------------------  ------
+good row                            -                                                                            ok    
+salary 50 rubles                    salary_in_range                                                              ok    
+salary 9 000 000 rubles             salary_in_range                                                              ok    
+salary_from greater than salary_to  salary_bounds_ordered                                                        ok    
+unknown currency                    salary_currency_known                                                        ok    
+published in the future             published_not_in_future                                                      ok    
+published after the snapshot        published_not_in_future                                                      ok    
+empty name                          required_fields_present                                                      ok    
+no skills                           skills_present                                                               ok    
+skill with spaces                   skills_converted_correctly                                                   ok    
+duplicated skill                    skills_converted_correctly                                                   ok    
+date did not parse                  published_not_in_future, required_fields_present, types_converted_correctly  ok    
+salary did not parse                types_converted_correctly                                                    ok    
+same vacancy_id, first copy         vacancy_id_unique                                                            ok    
+same vacancy_id, second copy        vacancy_id_unique                                                            ok    
+checks that fired at least once: 9 of 9
+all cases as expected: True

@@ -1,0 +1,31 @@
+stack_size,stack,vacancy_count,salaried_count,median_salary
+1,Low latency,2408,1370,348500.0
+1,Алготрейдинг,984,575,281010.0
+1,C++20,3273,1911,239000.0
+1,SIMD,1926,1112,238907.5
+1,Технический английский,2120,1184,233547.5
+1,FIX protocol,867,493,218000.0
+1,C++17,4395,2517,212000.0
+1,Rust,775,432,206250.0
+1,Bash,2646,1550,206190.0
+1,CUDA,1531,882,200970.0
+2,Low latency + Rust,95,57,467190.0
+2,Linux kernel + Low latency,152,75,445500.0
+2,Low latency + Алготрейдинг,293,176,437305.0
+2,Low latency + SIMD,428,237,428040.0
+2,C++20 + Linux kernel,149,80,412815.0
+2,SIMD + Алготрейдинг,120,72,403027.5
+2,Low latency + Технический английский,426,225,398025.0
+2,Linux kernel + SIMD,71,42,397807.5
+2,Алготрейдинг + Технический английский,130,80,395632.5
+2,C++20 + Low latency,934,540,395240.0
+3,C++20 + Linux kernel + Low latency,70,33,478500.0
+3,Linux + Linux kernel + Low latency,121,57,478500.0
+3,Linux + Low latency + Rust,83,50,475250.0
+3,C++ + Low latency + Rust,95,57,467190.0
+3,C++ + Linux kernel + Low latency,145,70,465494.5
+3,Linux kernel + Low latency + Python,56,30,463494.5
+3,Low latency + Python + Алготрейдинг,111,65,456750.0
+3,Low latency + Алготрейдинг + Технический английский,55,34,455858.2
+3,CMake + Low latency + Алготрейдинг,100,54,453570.0
+3,Linux + Low latency + Алготрейдинг,250,146,451500.0
