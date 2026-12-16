@@ -24,7 +24,7 @@ HW3/
 ├── RUN.md               этот файл
 ├── requirements.txt     зависимости Python
 ├── src/                 код
-├── report/              отчёт (report.md, report.pdf) и скриншоты
+├── report/              отчёт (report.md, report.pdf) и картинки
 ├── results/             результаты расчётов, профилирование, консольные логи (results/logs)
 ├── data/                сгенерированный датасет (не хранится в git)
 └── disks/               «диски» RustFS (не хранятся в git)
