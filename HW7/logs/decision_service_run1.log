@@ -1,0 +1,155 @@
+decision service started: model regex-rules-v1, group decision-service, pause 1.5 s per vacancy
+partition 0 assigned: committed offset none, reading from offset 0
+offset 0: received vacancy 94934380
+offset 0: answered vacancy 94934380, grade unknown, work format гибрид
+offset 1: received vacancy 94926031
+offset 1: answered vacancy 94926031, grade junior, work format гибрид
+offset 2: received vacancy 94921949
+offset 2: answered vacancy 94921949, grade unknown, work format гибрид
+offset 3: received vacancy 94917527
+offset 3: answered vacancy 94917527, grade unknown, work format не указано
+offset 4: received vacancy 94909783
+offset 4: answered vacancy 94909783, grade junior, work format не указано
+offset 5: received vacancy 94907751
+offset 5: answered vacancy 94907751, grade unknown, work format гибрид
+offset 6: received vacancy 94905837
+offset 6: answered vacancy 94905837, grade unknown, work format не указано
+offset 7: received vacancy 94863899
+offset 7: answered vacancy 94863899, grade unknown, work format гибрид
+offset 8: received vacancy 94860111
+offset 8: answered vacancy 94860111, grade unknown, work format не указано
+offset 9: received vacancy 94856005
+offset 9: answered vacancy 94856005, grade unknown, work format гибрид
+offset 10: received vacancy 94850453
+offset 10: answered vacancy 94850453, grade unknown, work format не указано
+offset 11: received vacancy 94834818
+offset 11: answered vacancy 94834818, grade unknown, work format не указано
+offset 12: received vacancy 94819024
+offset 12: answered vacancy 94819024, grade unknown, work format гибрид
+offset 13: received vacancy 94804478
+offset 13: answered vacancy 94804478, grade unknown, work format гибрид
+offset 14: received vacancy 94793716
+offset 14: answered vacancy 94793716, grade unknown, work format не указано
+offset 15: received vacancy 94783222
+offset 15: answered vacancy 94783222, grade unknown, work format гибрид
+offset 16: received vacancy 94772913
+offset 16: answered vacancy 94772913, grade unknown, work format гибрид
+offset 17: received vacancy 94732866
+offset 17: answered vacancy 94732866, grade unknown, work format не указано
+offset 18: received vacancy 94732118
+offset 18: answered vacancy 94732118, grade unknown, work format не указано
+offset 19: received vacancy 94673557
+offset 19: answered vacancy 94673557, grade unknown, work format не указано
+offset 20: received vacancy 94652880
+offset 20: answered vacancy 94652880, grade unknown, work format гибрид
+offset 21: received vacancy 94601911
+offset 21: answered vacancy 94601911, grade unknown, work format не указано
+offset 22: received vacancy 94553847
+offset 22: answered vacancy 94553847, grade unknown, work format гибрид
+offset 23: received vacancy 94516441
+offset 23: answered vacancy 94516441, grade unknown, work format не указано
+offset 24: received vacancy 94512549
+offset 24: answered vacancy 94512549, grade unknown, work format не указано
+offset 25: received vacancy 94507990
+offset 25: answered vacancy 94507990, grade unknown, work format не указано
+offset 26: received vacancy 94507251
+offset 26: answered vacancy 94507251, grade middle, work format не указано
+offset 27: received vacancy 94487084
+offset 27: answered vacancy 94487084, grade unknown, work format гибрид
+offset 28: received vacancy 94445903
+offset 28: answered vacancy 94445903, grade unknown, work format гибрид
+offset 29: received vacancy 94421129
+offset 29: answered vacancy 94421129, grade unknown, work format гибрид
+offset 30: received vacancy 94404284
+offset 30: answered vacancy 94404284, grade unknown, work format гибрид
+offset 31: received vacancy 94399387
+offset 31: answered vacancy 94399387, grade unknown, work format гибрид
+offset 32: received vacancy 94393754
+offset 32: answered vacancy 94393754, grade unknown, work format не указано
+offset 33: received vacancy 94353848
+offset 33: answered vacancy 94353848, grade unknown, work format гибрид
+offset 34: received vacancy 94332791
+offset 34: answered vacancy 94332791, grade unknown, work format гибрид
+offset 35: received vacancy 94295514
+offset 35: answered vacancy 94295514, grade unknown, work format гибрид
+offset 36: received vacancy 94283321
+offset 36: answered vacancy 94283321, grade unknown, work format не указано
+offset 37: received vacancy 94227397
+offset 37: answered vacancy 94227397, grade middle, work format не указано
+offset 38: received vacancy 94226277
+offset 38: answered vacancy 94226277, grade unknown, work format гибрид
+offset 39: received vacancy 94169141
+offset 39: answered vacancy 94169141, grade unknown, work format не указано
+offset 40: received vacancy 94126602
+offset 40: answered vacancy 94126602, grade unknown, work format не указано
+offset 41: received vacancy 94110516
+offset 41: answered vacancy 94110516, grade unknown, work format не указано
+offset 42: received vacancy 94058171
+offset 42: answered vacancy 94058171, grade unknown, work format не указано
+offset 43: received vacancy 94033968
+offset 43: answered vacancy 94033968, grade unknown, work format гибрид
+offset 44: received vacancy 94031567
+offset 44: answered vacancy 94031567, grade unknown, work format не указано
+offset 45: received vacancy 94020489
+offset 45: answered vacancy 94020489, grade unknown, work format не указано
+offset 46: received vacancy 94017298
+offset 46: answered vacancy 94017298, grade unknown, work format не указано
+offset 47: received vacancy 93935098
+offset 47: answered vacancy 93935098, grade unknown, work format не указано
+offset 48: received vacancy 93926369
+offset 48: answered vacancy 93926369, grade unknown, work format не указано
+offset 49: received vacancy 93925251
+offset 49: answered vacancy 93925251, grade unknown, work format гибрид
+offset 50: received vacancy 93910056
+offset 50: answered vacancy 93910056, grade unknown, work format гибрид
+offset 51: received vacancy 93855149
+offset 51: answered vacancy 93855149, grade unknown, work format не указано
+offset 52: received vacancy 93839096
+offset 52: answered vacancy 93839096, grade unknown, work format гибрид
+offset 53: received vacancy 93798358
+offset 53: answered vacancy 93798358, grade junior, work format не указано
+offset 54: received vacancy 93795145
+offset 54: answered vacancy 93795145, grade unknown, work format не указано
+offset 55: received vacancy 93779249
+offset 55: answered vacancy 93779249, grade unknown, work format не указано
+offset 56: received vacancy 93761273
+offset 56: answered vacancy 93761273, grade unknown, work format не указано
+offset 57: received vacancy 93745790
+offset 57: answered vacancy 93745790, grade unknown, work format гибрид
+offset 58: received vacancy 93741095
+offset 58: answered vacancy 93741095, grade unknown, work format не указано
+offset 59: received vacancy 93720513
+offset 59: answered vacancy 93720513, grade unknown, work format не указано
+offset 60: received vacancy 93710409
+offset 60: answered vacancy 93710409, grade unknown, work format не указано
+offset 61: received vacancy 93686715
+offset 61: answered vacancy 93686715, grade unknown, work format не указано
+offset 62: received vacancy 93683651
+offset 62: answered vacancy 93683651, grade junior, work format не указано
+offset 63: received vacancy 93679334
+offset 63: answered vacancy 93679334, grade unknown, work format гибрид
+offset 64: received vacancy 93671187
+offset 64: answered vacancy 93671187, grade unknown, work format не указано
+offset 65: received vacancy 93650365
+offset 65: answered vacancy 93650365, grade unknown, work format не указано
+offset 66: received vacancy 93637820
+offset 66: answered vacancy 93637820, grade unknown, work format не указано
+offset 67: received vacancy 93627974
+offset 67: answered vacancy 93627974, grade unknown, work format гибрид
+offset 68: received vacancy 93623516
+offset 68: answered vacancy 93623516, grade unknown, work format гибрид
+offset 69: received vacancy 93573364
+offset 69: answered vacancy 93573364, grade unknown, work format гибрид
+offset 70: received vacancy 93569821
+offset 70: answered vacancy 93569821, grade unknown, work format не указано
+offset 71: received vacancy 93512459
+offset 71: answered vacancy 93512459, grade unknown, work format гибрид
+offset 72: received vacancy 93508161
+offset 72: answered vacancy 93508161, grade unknown, work format не указано
+offset 73: received vacancy 93504903
+offset 73: answered vacancy 93504903, grade unknown, work format не указано
+offset 74: received vacancy 93474483
+offset 74: answered vacancy 93474483, grade unknown, work format гибрид
+offset 75: received vacancy 93462944
+offset 75: answered vacancy 93462944, grade unknown, work format гибрид
+offset 76: received vacancy 93387793

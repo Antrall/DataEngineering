@@ -1,0 +1,66 @@
+stream.vacancy_answers: 150 rows, vacancies sent: 150
+missing vacancies: 0, unexpected vacancies: 0
+duplicated vacancy_id in the table: 0
+topic answers: 151 messages, 150 distinct vacancy_id
+== vacancies answered more than once in the topic
+vacancy_id  offsets in the topic  rows in the table
+----------  --------------------  -----------------
+91949503    120, 121              1                
+== answers by grade
+grade    vacancies
+-------  ---------
+unknown  131      
+middle   8        
+junior   7        
+senior   4        
+== answers by work format
+work format  vacancies
+-----------  ---------
+не указано   75       
+гибрид       75       
+== speed of the decision service by the timestamps of the answers in Kafka (a pause of 1.5 s per vacancy is built in)
+run  answers  intervals  duration, s  answers per minute
+---  -------  ---------  -----------  ------------------
+1    76       75         113.0        39.8              
+2    45       44         66.2         39.9              
+3    30       29         43.6         39.9              
+== table snapshots
+snapshot id          operation  records
+-------------------  ---------  -------
+54551000826904944    append     6      
+6453399654531608276  append     12     
+3093817029510886614  append     18     
+779028781835300762   append     24     
+6111220387746504707  append     30     
+6518901194805324741  append     36     
+4494617567071818802  append     42     
+2558396032752114439  append     48     
+6148324367407891452  append     54     
+4394260019875204494  append     60     
+4983207762525867466  append     66     
+2372624585725903273  append     72     
+315205840393541148   append     76     
+7785176879752066050  append     82     
+6972979886025258452  append     88     
+6032244248208066610  append     94     
+577607330697172733   append     100    
+2072074344773466047  append     106    
+412041970584731795   append     112    
+4005479295538029572  append     118    
+7067627852627382783  append     121    
+1909131623149018257  overwrite  120    
+158364672624085256   append     121    
+1875779189908097233  append     126    
+321756554216418024   append     132    
+8397092977801642690  append     138    
+1512678387697521390  append     144    
+5157189125962247166  append     150    
+table exported to results/vacancy_answers.csv
+== first rows of the export
+vacancy_id  grade    work_format  model           answered_at        
+----------  -------  -----------  --------------  -------------------
+94934380    unknown  гибрид       regex-rules-v1  2026-12-16T15:01:01
+94926031    junior   гибрид       regex-rules-v1  2026-12-16T15:01:03
+94921949    unknown  гибрид       regex-rules-v1  2026-12-16T15:01:05
+94917527    unknown  не указано   regex-rules-v1  2026-12-16T15:01:06
+all vacancies are present exactly once: True

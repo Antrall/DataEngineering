@@ -1,0 +1,28 @@
+> docker ps --filter name=kafka
+NAMES     IMAGE
+kafka     apache/kafka:3.9.0
+broker localhost:9092: topics created: vacancies, answers
+> kafka-topics.sh --list
+answers
+vacancies
+> kafka-topics.sh --describe --topic vacancies
+Topic: vacancies	TopicId: 3SyV4b4eT4iQpMNyyGcRFg	PartitionCount: 1	ReplicationFactor: 1	Configs: 
+	Topic: vacancies	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+> kafka-topics.sh --describe --topic answers
+Topic: answers	TopicId: _G4et5XxQCSeL_9nAZ5zqw	PartitionCount: 1	ReplicationFactor: 1	Configs: 
+	Topic: answers	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
+== topic vacancies: fields
+field        type     required
+-----------  -------  --------
+vacancy_id   integer  True    
+name         string   True    
+description  string   True    
+sent_at      string   True    
+== topic answers: fields
+field        type     required
+-----------  -------  --------
+vacancy_id   integer  True    
+grade        string   True    
+work_format  string   True    
+model        string   True    
+answered_at  string   True    

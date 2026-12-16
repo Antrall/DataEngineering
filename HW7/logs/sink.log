@@ -1,0 +1,27 @@
+sink started: group iceberg-sink, table stream.vacancy_answers
+written 6 answers (vacancy_id 94934380 ... 94907751), committed offset 6
+written 6 answers (vacancy_id 94905837 ... 94834818), committed offset 12
+written 6 answers (vacancy_id 94819024 ... 94732866), committed offset 18
+written 6 answers (vacancy_id 94732118 ... 94516441), committed offset 24
+written 6 answers (vacancy_id 94512549 ... 94421129), committed offset 30
+written 6 answers (vacancy_id 94404284 ... 94295514), committed offset 36
+written 6 answers (vacancy_id 94283321 ... 94110516), committed offset 42
+written 6 answers (vacancy_id 94058171 ... 93935098), committed offset 48
+written 6 answers (vacancy_id 93926369 ... 93798358), committed offset 54
+written 6 answers (vacancy_id 93795145 ... 93720513), committed offset 60
+written 6 answers (vacancy_id 93710409 ... 93650365), committed offset 66
+written 6 answers (vacancy_id 93637820 ... 93512459), committed offset 72
+written 4 answers (vacancy_id 93508161 ... 93462944), committed offset 76
+written 6 answers (vacancy_id 93387793 ... 93208767), committed offset 82
+written 6 answers (vacancy_id 93208702 ... 93117790), committed offset 88
+written 6 answers (vacancy_id 93066966 ... 92924205), committed offset 94
+written 6 answers (vacancy_id 92922086 ... 92565957), committed offset 100
+written 6 answers (vacancy_id 92531064 ... 92471006), committed offset 106
+written 6 answers (vacancy_id 92460931 ... 92301736), committed offset 112
+written 6 answers (vacancy_id 92249231 ... 92069144), committed offset 118
+written 3 answers (vacancy_id 92029181 ... 91949503), committed offset 121
+written 6 answers (vacancy_id 91949503 ... 91848465), committed offset 127
+written 6 answers (vacancy_id 91827603 ... 91662762), committed offset 133
+written 6 answers (vacancy_id 91650554 ... 91530989), committed offset 139
+written 6 answers (vacancy_id 91450507 ... 91300698), committed offset 145
+written 6 answers (vacancy_id 91289395 ... 91206904), committed offset 151

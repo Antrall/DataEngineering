@@ -1,0 +1,4 @@
+confluent-kafka
+pyiceberg[sql-sqlite,pyarrow]==0.12.0
+pandas
+matplotlib

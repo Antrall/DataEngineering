@@ -1,0 +1,15 @@
+silver.vacancies: 49801 vacancies of the segment
+sorted by published_at, then by vacancy_id, both descending: 49801 rows
+after dropping vacancies with an identical description (the first one is kept): 49762 rows
+batch: first 150 vacancies
+published from 2024-11-09 to 2024-11-09
+unique vacancy_id: 150, unique descriptions: 150
+== first rows of the batch
+vacancy_id  published   name                                 
+----------  ----------  -------------------------------------
+94934380    2024-11-09  Разработчик C++/CUDA                 
+94926031    2024-11-09  Программист C++ (начинающий)         
+94921949    2024-11-09  Инженер-программист микроконтроллеров
+94917527    2024-11-09  Инженер-программист микроконтроллеров
+94909783    2024-11-09  Программист C++ (начинающий)         
+batch saved to results/source_batch.csv

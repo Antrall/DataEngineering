@@ -1,0 +1,85 @@
+== reset: topics, consumer groups and the answers table
+== producer
+producer: 150 vacancies sent to topic vacancies, first 94934380, last 91206904
+== groups right after the producer finished
+> kafka-consumer-groups.sh --describe --group decision-service
+topic      partition  current offset  log end offset  lag
+---------  ---------  --------------  --------------  ---
+vacancies  0          -               150             -  
+> kafka-consumer-groups.sh --describe --group iceberg-sink
+topic    partition  current offset  log end offset  lag
+-------  ---------  --------------  --------------  ---
+answers  0          -               2               -  
+== run 1: waiting until 75 vacancies are processed
+t =  10 s: processed 2, lag of decision-service 148, written to Iceberg 0
+t =  30 s: processed 15, lag of decision-service 135, written to Iceberg 12
+t =  50 s: processed 29, lag of decision-service 121, written to Iceberg 24
+t =  70 s: processed 42, lag of decision-service 108, written to Iceberg 36
+t =  90 s: processed 55, lag of decision-service 95, written to Iceberg 54
+t = 110 s: processed 69, lag of decision-service 81, written to Iceberg 66
+== the stop is requested 0.4 s after the confirmed position reached 75, at a random moment of the next vacancy
+== decision service stopped by force, committed position 76
+> kafka-consumer-groups.sh --describe --group decision-service
+topic      partition  current offset  log end offset  lag
+---------  ---------  --------------  --------------  ---
+vacancies  0          76              150             74 
+> kafka-consumer-groups.sh --describe --group iceberg-sink
+topic    partition  current offset  log end offset  lag
+-------  ---------  --------------  --------------  ---
+answers  0          72              76              4  
+== pause 120 s: the service is down, the producer has nothing new, the sink drains the answers topic
+t = 124 s: processed 76, lag of decision-service 74, written to Iceberg 72
+t = 144 s: processed 76, lag of decision-service 74, written to Iceberg 76
+t = 164 s: processed 76, lag of decision-service 74, written to Iceberg 76
+t = 184 s: processed 76, lag of decision-service 74, written to Iceberg 76
+t = 204 s: processed 76, lag of decision-service 74, written to Iceberg 76
+t = 224 s: processed 76, lag of decision-service 74, written to Iceberg 76
+t = 244 s: processed 76, lag of decision-service 74, written to Iceberg 76
+> kafka-consumer-groups.sh --describe --group decision-service
+topic      partition  current offset  log end offset  lag
+---------  ---------  --------------  --------------  ---
+vacancies  0          76              150             74 
+> kafka-consumer-groups.sh --describe --group iceberg-sink
+topic    partition  current offset  log end offset  lag
+-------  ---------  --------------  --------------  ---
+answers  0          76              76              0  
+== run 2: decision service started again, a crash is injected after publishing the answer for offset 120 and before committing it
+t = 247 s: processed 76, lag of decision-service 74, written to Iceberg 76
+t = 267 s: processed 89, lag of decision-service 61, written to Iceberg 88
+t = 287 s: processed 102, lag of decision-service 48, written to Iceberg 100
+t = 307 s: processed 115, lag of decision-service 35, written to Iceberg 112
+== decision service crashed with exit code 1, committed position 120
+> kafka-consumer-groups.sh --describe --group decision-service
+topic      partition  current offset  log end offset  lag
+---------  ---------  --------------  --------------  ---
+vacancies  0          120             150             30 
+> kafka-consumer-groups.sh --describe --group iceberg-sink
+topic    partition  current offset  log end offset  lag
+-------  ---------  --------------  --------------  ---
+answers  0          118             121             3  
+== run 3: decision service started again
+t = 321 s: processed 120, lag of decision-service 30, written to Iceberg 121
+t = 341 s: processed 120, lag of decision-service 30, written to Iceberg 121
+t = 361 s: processed 121, lag of decision-service 29, written to Iceberg 121
+t = 381 s: processed 134, lag of decision-service 16, written to Iceberg 133
+t = 401 s: processed 147, lag of decision-service 3, written to Iceberg 145
+== groups at the end
+> kafka-consumer-groups.sh --describe --group decision-service
+topic      partition  current offset  log end offset  lag
+---------  ---------  --------------  --------------  ---
+vacancies  0          150             150             0  
+> kafka-consumer-groups.sh --describe --group iceberg-sink
+topic    partition  current offset  log end offset  lag
+-------  ---------  --------------  --------------  ---
+answers  0          151             151             0  
+== first lines of run 2 of the decision service
+decision service started: model regex-rules-v1, group decision-service, pause 1.5 s per vacancy
+partition 0 assigned: committed offset 76, reading from offset 76
+offset 76: received vacancy 93387793
+offset 76: answered vacancy 93387793, grade unknown, work format не указано
+== first lines of run 3 of the decision service
+decision service started: model regex-rules-v1, group decision-service, pause 1.5 s per vacancy
+partition 0 assigned: committed offset 120, reading from offset 120
+offset 120: received vacancy 91949503
+offset 120: answered vacancy 91949503, grade middle, work format гибрид
+metrics saved to results/metrics.csv (202 samples)
